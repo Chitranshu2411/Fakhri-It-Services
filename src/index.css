@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #880808;
+  --color-secondary: #475569;
+  --font-sans: Inter, sans-serif;
+
+  /* Override Indigo to Fakhri Red Palette */
+  --color-indigo-50: #fef2f2;
+  --color-indigo-100: #fee2e2;
+  --color-indigo-200: #fecaca;
+  --color-indigo-300: #fca5a5;
+  --color-indigo-400: #f87171;
+  --color-indigo-500: #ef4444;
+  --color-indigo-600: #880808;
+  --color-indigo-700: #7f1d1d;
+  --color-indigo-800: #660606;
+  --color-indigo-900: #450a0a;
+  --color-indigo-950: #450a0a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
